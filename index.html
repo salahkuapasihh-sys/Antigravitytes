@@ -1,0 +1,3197 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nadia Pratama (@nadia.pratama) • Foto dan video Instagram</title>
+  <meta name="description" content="148 kiriman, 28,4 rb pengikut, 612 mengikuti — Lihat foto dan video Instagram dari Nadia Pratama (@nadia.pratama), fotografer visual & analog di Jakarta dan Bali." />
+  <style>
+    /* ============================================================
+       Instagram Exact Design Tokens (Light & Dark)
+       ============================================================ */
+    :root,
+    [data-theme="light"] {
+      --ig-bg: #ffffff;
+      --ig-elevated: #ffffff;
+      --ig-sidebar-bg: #ffffff;
+      --ig-surface: #efefef;
+      --ig-surface-hover: #dbdbdb;
+      --ig-nav-hover: rgba(0, 0, 0, 0.05);
+      --ig-separator: #dbdbdb;
+      --ig-separator-soft: #efefef;
+      --ig-text: #000000;
+      --ig-text-secondary: #737373;
+      --ig-text-tertiary: #8e8e8e;
+      --ig-link: #00376b;
+      --ig-primary: #0095f6;
+      --ig-primary-hover: #1877f2;
+      --ig-danger: #ed4956;
+      --ig-like: #ff3040;
+      --ig-badge-blue: #0095f6;
+      --ig-highlight-ring: #dbdbdb;
+      --ig-modal-backdrop: rgba(0, 0, 0, 0.65);
+      --ig-shadow: 0 12px 28px rgba(0, 0, 0, 0.2), 0 2px 4px rgba(0, 0, 0, 0.1);
+      --ig-toast-bg: #262626;
+      --ig-toast-text: #ffffff;
+      --ig-input-bg: #efefef;
+      --ig-thread-bg: #efefef;
+    }
+
+    [data-theme="dark"] {
+      --ig-bg: #000000;
+      --ig-elevated: #262626;
+      --ig-sidebar-bg: #000000;
+      --ig-surface: #363636;
+      --ig-surface-hover: #262626;
+      --ig-nav-hover: rgba(255, 255, 255, 0.1);
+      --ig-separator: #262626;
+      --ig-separator-soft: #1f1f1f;
+      --ig-text: #f5f5f5;
+      --ig-text-secondary: #a8a8a8;
+      --ig-text-tertiary: #8e8e8e;
+      --ig-link: #e0f1ff;
+      --ig-primary: #0095f6;
+      --ig-primary-hover: #1877f2;
+      --ig-danger: #ed4956;
+      --ig-like: #ff3040;
+      --ig-badge-blue: #0095f6;
+      --ig-highlight-ring: #363636;
+      --ig-modal-backdrop: rgba(0, 0, 0, 0.78);
+      --ig-shadow: 0 12px 32px rgba(0, 0, 0, 0.6);
+      --ig-toast-bg: #f5f5f5;
+      --ig-toast-text: #000000;
+      --ig-input-bg: #1c1c1c;
+      --ig-thread-bg: #262626;
+    }
+
+    /* ============================================================
+       Reset & Base Typography (Instagram System Stack)
+       ============================================================ */
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--ig-bg);
+      color: var(--ig-text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 14px;
+      line-height: 18px;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      color: inherit;
+      background: none;
+      border: 0;
+      padding: 0;
+      cursor: pointer;
+    }
+
+    button:focus-visible,
+    a:focus-visible,
+    input:focus-visible {
+      outline: 2px solid var(--ig-primary);
+      outline-offset: 2px;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    /* ============================================================
+       App Shell: Desktop Sidebar + Main Profile Area
+       ============================================================ */
+    .app-shell {
+      display: flex;
+      min-height: 100vh;
+    }
+
+    /* Desktop Left Sidebar */
+    .sidebar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      bottom: 0;
+      width: 244px;
+      background: var(--ig-sidebar-bg);
+      border-right: 1px solid var(--ig-separator);
+      padding: 8px 12px 20px;
+      display: flex;
+      flex-direction: column;
+      z-index: 40;
+      transition: background-color 0.2s ease, border-color 0.2s ease, width 0.2s ease;
+    }
+
+    .sidebar-logo {
+      height: 92px;
+      padding: 25px 12px 16px;
+      display: flex;
+      align-items: center;
+      margin-bottom: 4px;
+    }
+
+    .sidebar-logo .wordmark {
+      height: 29px;
+      width: auto;
+      fill: var(--ig-text);
+      display: block;
+    }
+
+    .sidebar-logo .glyph {
+      width: 24px;
+      height: 24px;
+      display: none;
+      fill: none;
+      stroke: var(--ig-text);
+    }
+
+    .sidebar-nav {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      flex: 1;
+    }
+
+    .nav-item {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      height: 48px;
+      padding: 12px;
+      border-radius: 8px;
+      font-size: 16px;
+      line-height: 20px;
+      font-weight: 400;
+      color: var(--ig-text);
+      transition: background-color 0.15s ease, transform 0.1s ease;
+      position: relative;
+      width: 100%;
+      text-align: left;
+    }
+
+    .nav-item:hover {
+      background: var(--ig-nav-hover);
+    }
+
+    .nav-item:active {
+      transform: scale(0.98);
+    }
+
+    .nav-item.active {
+      font-weight: 700;
+    }
+
+    .nav-icon-wrap {
+      position: relative;
+      width: 24px;
+      height: 24px;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.15s ease;
+    }
+
+    .nav-item:hover .nav-icon-wrap {
+      transform: scale(1.05);
+    }
+
+    .nav-item svg {
+      width: 24px;
+      height: 24px;
+      display: block;
+    }
+
+    .nav-dot {
+      position: absolute;
+      top: 0;
+      right: -1px;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #ff3040;
+      border: 1.5px solid var(--ig-sidebar-bg);
+    }
+
+    .nav-avatar {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 1.5px solid var(--ig-text);
+    }
+
+    .sidebar-bottom {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      margin-top: auto;
+    }
+
+    /* Mobile Top Header */
+    .mobile-header {
+      display: none;
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      height: 44px;
+      background: var(--ig-bg);
+      border-bottom: 1px solid var(--ig-separator-soft);
+      padding: 0 12px;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .mobile-header-left,
+    .mobile-header-right {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      min-width: 64px;
+    }
+
+    .mobile-header-right {
+      justify-content: flex-end;
+    }
+
+    .mobile-header-title {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    .icon-btn {
+      width: 32px;
+      height: 32px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      transition: background-color 0.15s ease, opacity 0.15s ease;
+    }
+
+    .icon-btn:hover {
+      background: var(--ig-nav-hover);
+    }
+
+    /* Mobile Bottom Navigation */
+    .mobile-bottom-nav {
+      display: none;
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 49px;
+      background: var(--ig-bg);
+      border-top: 1px solid var(--ig-separator);
+      z-index: 50;
+      align-items: center;
+      justify-content: space-around;
+      padding-bottom: env(safe-area-inset-bottom, 0);
+    }
+
+    .mobile-bottom-nav button {
+      width: 48px;
+      height: 48px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* ============================================================
+       Main Profile Content Area
+       ============================================================ */
+    .main-content {
+      margin-left: 244px;
+      flex: 1;
+      min-width: 0;
+      padding: 30px 20px 60px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .profile-container {
+      width: 100%;
+      max-width: 935px;
+    }
+
+    /* Profile Header */
+    .profile-header {
+      display: grid;
+      grid-template-columns: minmax(150px, 283px) 1fr;
+      column-gap: 30px;
+      margin-bottom: 44px;
+      align-items: start;
+    }
+
+    .avatar-column {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding-top: 4px;
+    }
+
+    .story-ring-btn {
+      position: relative;
+      width: 166px;
+      height: 166px;
+      border-radius: 50%;
+      padding: 4px;
+      background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: transform 0.18s ease;
+    }
+
+    .story-ring-btn:hover {
+      transform: scale(1.025);
+    }
+
+    .story-ring-btn:active {
+      transform: scale(0.97);
+    }
+
+    .story-ring-btn.viewed {
+      background: var(--ig-highlight-ring);
+    }
+
+    .story-ring-inner {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      padding: 4px;
+      background: var(--ig-bg);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background-color 0.2s ease;
+    }
+
+    .profile-avatar {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 1px solid rgba(0, 0, 0, 0.06);
+    }
+
+    .profile-info {
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .profile-title-row {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px 20px;
+    }
+
+    .username-wrap {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      min-width: 0;
+    }
+
+    .profile-username {
+      margin: 0;
+      font-size: 20px;
+      line-height: 25px;
+      font-weight: 400;
+      letter-spacing: -0.01em;
+      color: var(--ig-text);
+    }
+
+    .verified-badge {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+      display: block;
+    }
+
+    .profile-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .btn-ig {
+      height: 32px;
+      padding: 0 16px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 600;
+      line-height: 18px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      white-space: nowrap;
+      transition: background-color 0.15s ease, transform 0.1s ease;
+    }
+
+    .btn-ig:active {
+      transform: scale(0.97);
+    }
+
+    .btn-ig-primary {
+      background: var(--ig-primary);
+      color: #ffffff;
+    }
+
+    .btn-ig-primary:hover {
+      background: var(--ig-primary-hover);
+    }
+
+    .btn-ig-secondary {
+      background: var(--ig-surface);
+      color: var(--ig-text);
+    }
+
+    .btn-ig-secondary:hover {
+      background: var(--ig-surface-hover);
+    }
+
+    .btn-ig-icon {
+      width: 32px;
+      height: 32px;
+      padding: 0;
+    }
+
+    .btn-more-desktop {
+      width: 32px;
+      height: 32px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+    }
+
+    .btn-more-desktop:hover {
+      background: var(--ig-nav-hover);
+    }
+
+    /* Stats Row */
+    .profile-stats {
+      display: flex;
+      align-items: center;
+      gap: 40px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      font-size: 16px;
+      line-height: 20px;
+    }
+
+    .profile-stats button {
+      font-size: inherit;
+      line-height: inherit;
+      color: var(--ig-text);
+      display: inline-flex;
+      align-items: baseline;
+      gap: 4px;
+    }
+
+    .profile-stats button:hover {
+      opacity: 0.72;
+    }
+
+    .stat-count {
+      font-weight: 600;
+      color: var(--ig-text);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .stat-label {
+      font-weight: 400;
+      color: var(--ig-text);
+    }
+
+    /* Bio */
+    .profile-bio {
+      font-size: 14px;
+      line-height: 19px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 2px;
+    }
+
+    .bio-name {
+      font-weight: 600;
+      font-size: 14px;
+      color: var(--ig-text);
+    }
+
+    .threads-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: var(--ig-thread-bg);
+      color: var(--ig-text);
+      font-size: 12px;
+      font-weight: 500;
+      padding: 3px 8px;
+      border-radius: 999px;
+      margin: 4px 0 3px;
+      transition: opacity 0.15s ease;
+    }
+
+    .threads-pill:hover {
+      opacity: 0.8;
+    }
+
+    .bio-category {
+      color: var(--ig-text-secondary);
+      font-size: 14px;
+    }
+
+    .bio-text {
+      margin: 1px 0 0;
+      white-space: pre-line;
+      color: var(--ig-text);
+    }
+
+    .bio-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      margin-top: 2px;
+      font-weight: 600;
+      color: var(--ig-link);
+    }
+
+    .bio-link:hover {
+      text-decoration: underline;
+    }
+
+    .mutual-line {
+      margin-top: 10px;
+      font-size: 12px;
+      line-height: 16px;
+      color: var(--ig-text-secondary);
+    }
+
+    .mutual-line strong {
+      color: var(--ig-text);
+      font-weight: 600;
+    }
+
+    /* Mobile-only Stats Strip & Bio Layout Helpers */
+    .mobile-bio-container {
+      display: none;
+    }
+
+    .mobile-stats-strip {
+      display: none;
+    }
+
+    /* ============================================================
+       Story Highlights Row
+       ============================================================ */
+    .highlights-section {
+      margin-bottom: 44px;
+      padding: 0 24px;
+    }
+
+    .highlights-list {
+      display: flex;
+      align-items: flex-start;
+      gap: 46px;
+      list-style: none;
+      margin: 0;
+      padding: 4px 0;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+
+    .highlights-list::-webkit-scrollbar {
+      display: none;
+    }
+
+    .highlight-btn {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      width: 87px;
+      flex-shrink: 0;
+      transition: transform 0.15s ease;
+    }
+
+    .highlight-btn:hover .highlight-ring {
+      transform: scale(1.04);
+    }
+
+    .highlight-btn:active .highlight-ring {
+      transform: scale(0.96);
+    }
+
+    .highlight-ring {
+      width: 87px;
+      height: 87px;
+      border-radius: 50%;
+      border: 1px solid var(--ig-highlight-ring);
+      padding: 3px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--ig-bg);
+      transition: transform 0.15s ease;
+    }
+
+    .highlight-img {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    .highlight-label {
+      font-size: 12px;
+      line-height: 16px;
+      font-weight: 600;
+      color: var(--ig-text);
+      max-width: 87px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    /* ============================================================
+       Profile Tabs (POSTINGAN / REELS / TERSIMPAN / DITANDAI)
+       ============================================================ */
+    .profile-tabs {
+      border-top: 1px solid var(--ig-separator);
+      display: flex;
+      justify-content: center;
+      gap: 60px;
+    }
+
+    .tab-btn {
+      position: relative;
+      height: 52px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ig-text-secondary);
+      border-top: 1px solid transparent;
+      margin-top: -1px;
+      transition: color 0.15s ease;
+    }
+
+    .tab-btn svg {
+      width: 12px;
+      height: 12px;
+      flex-shrink: 0;
+    }
+
+    .tab-btn.active {
+      color: var(--ig-text);
+      border-top-color: var(--ig-text);
+    }
+
+    .tab-btn:hover {
+      color: var(--ig-text);
+    }
+
+    /* ============================================================
+       Post & Reels 3-Column Grid
+       ============================================================ */
+    .media-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 4px;
+    }
+
+    .grid-tile {
+      position: relative;
+      aspect-ratio: 1 / 1;
+      overflow: hidden;
+      background: var(--ig-surface);
+      display: block;
+      width: 100%;
+    }
+
+    .media-grid.reels-mode .grid-tile {
+      aspect-ratio: 9 / 16;
+    }
+
+    .grid-tile img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.35s ease;
+    }
+
+    .grid-tile:hover img {
+      transform: scale(1.02);
+    }
+
+    .tile-badge {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      color: #ffffff;
+      filter: drop-shadow(0 1px 4px rgba(0, 0, 0, 0.45));
+      pointer-events: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .reel-views {
+      position: absolute;
+      left: 10px;
+      bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      color: #ffffff;
+      font-size: 14px;
+      font-weight: 600;
+      text-shadow: 0 1px 4px rgba(0, 0, 0, 0.55);
+      pointer-events: none;
+    }
+
+    .reel-gradient {
+      position: absolute;
+      inset: auto 0 0 0;
+      height: 45%;
+      background: linear-gradient(to top, rgba(0, 0, 0, 0.45), transparent);
+      pointer-events: none;
+    }
+
+    .tile-overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.34);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 26px;
+      color: #ffffff;
+      font-size: 16px;
+      font-weight: 700;
+      opacity: 0;
+      transition: opacity 0.16s ease;
+      pointer-events: none;
+    }
+
+    .grid-tile:hover .tile-overlay,
+    .grid-tile:focus-visible .tile-overlay {
+      opacity: 1;
+    }
+
+    .overlay-stat {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .empty-state {
+      grid-column: 1 / -1;
+      padding: 64px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 12px;
+      color: var(--ig-text);
+    }
+
+    .empty-icon-circle {
+      width: 62px;
+      height: 62px;
+      border-radius: 50%;
+      border: 2px solid var(--ig-text);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 4px;
+    }
+
+    .empty-state h3 {
+      margin: 0;
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .empty-state p {
+      margin: 0;
+      max-width: 340px;
+      font-size: 14px;
+      color: var(--ig-text-secondary);
+    }
+
+    /* Footer */
+    .ig-footer {
+      margin-top: 52px;
+      padding: 0 16px 16px;
+      text-align: center;
+      color: var(--ig-text-secondary);
+      font-size: 12px;
+      line-height: 16px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px 16px;
+      margin-bottom: 14px;
+    }
+
+    .footer-links a:hover {
+      text-decoration: underline;
+    }
+
+    .footer-meta {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      align-items: center;
+    }
+
+    /* ============================================================
+       Post Detail Modal
+       ============================================================ */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: var(--ig-modal-backdrop);
+      z-index: 100;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 56px;
+      animation: fadeIn 0.16s ease;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes popIn {
+      0% { transform: scale(0.95); opacity: 0; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+
+    .modal-close-btn {
+      position: fixed;
+      top: 16px;
+      right: 18px;
+      width: 38px;
+      height: 38px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #ffffff;
+      border-radius: 50%;
+      z-index: 110;
+      transition: background-color 0.15s ease;
+    }
+
+    .modal-close-btn:hover {
+      background: rgba(255, 255, 255, 0.14);
+    }
+
+    .modal-nav-btn {
+      position: fixed;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.92);
+      color: #000000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
+      z-index: 110;
+      transition: transform 0.12s ease, opacity 0.12s ease;
+    }
+
+    .modal-nav-btn:hover {
+      transform: translateY(-50%) scale(1.06);
+    }
+
+    .modal-nav-btn.prev { left: 16px; }
+    .modal-nav-btn.next { right: 16px; }
+
+    .post-dialog {
+      display: grid;
+      grid-template-columns: minmax(0, 1.3fr) minmax(335px, 420px);
+      width: 100%;
+      max-width: 1040px;
+      max-height: 90vh;
+      background: var(--ig-elevated);
+      border-radius: 4px;
+      overflow: hidden;
+      box-shadow: var(--ig-shadow);
+      animation: popIn 0.18s ease;
+    }
+
+    .post-media-pane {
+      position: relative;
+      background: #000000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 360px;
+      user-select: none;
+      cursor: pointer;
+    }
+
+    .post-media-pane img {
+      width: 100%;
+      height: 100%;
+      max-height: 90vh;
+      object-fit: cover;
+    }
+
+    .heart-burst {
+      position: absolute;
+      width: 96px;
+      height: 96px;
+      pointer-events: none;
+      opacity: 0;
+      transform: scale(0.4);
+      filter: drop-shadow(0 6px 18px rgba(0, 0, 0, 0.35));
+    }
+
+    .heart-burst.animate {
+      animation: heartBurst 0.85s ease forwards;
+    }
+
+    @keyframes heartBurst {
+      0% { opacity: 0; transform: scale(0.3); }
+      18% { opacity: 0.96; transform: scale(1.18); }
+      34% { opacity: 0.96; transform: scale(0.95); }
+      65% { opacity: 0.95; transform: scale(1.0); }
+      100% { opacity: 0; transform: scale(1.25); }
+    }
+
+    .post-side-pane {
+      display: flex;
+      flex-direction: column;
+      background: var(--ig-elevated);
+      border-left: 1px solid var(--ig-separator);
+      max-height: 90vh;
+      min-width: 0;
+    }
+
+    .post-side-header {
+      padding: 14px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid var(--ig-separator-soft);
+      flex-shrink: 0;
+    }
+
+    .post-author-group {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .post-mini-avatar {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      object-fit: cover;
+      flex-shrink: 0;
+    }
+
+    .post-author-meta {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .post-author-line {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .post-location {
+      font-size: 12px;
+      color: var(--ig-text-secondary);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .post-comments-scroll {
+      flex: 1;
+      overflow-y: auto;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .comment-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 14px;
+      line-height: 19px;
+    }
+
+    .comment-avatar-initials {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      font-weight: 700;
+      color: #ffffff;
+    }
+
+    .comment-body {
+      flex: 1;
+      min-width: 0;
+      word-wrap: break-word;
+    }
+
+    .comment-user {
+      font-weight: 600;
+      margin-right: 5px;
+    }
+
+    .comment-hashtag {
+      color: var(--ig-link);
+    }
+
+    .comment-meta {
+      margin-top: 6px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 12px;
+      color: var(--ig-text-secondary);
+    }
+
+    .post-actions-box {
+      border-top: 1px solid var(--ig-separator-soft);
+      padding: 10px 16px 8px;
+      flex-shrink: 0;
+    }
+
+    .post-action-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 8px;
+    }
+
+    .post-action-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .action-svg-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 24px;
+      height: 24px;
+      color: var(--ig-text);
+      transition: transform 0.14s ease, opacity 0.14s ease;
+    }
+
+    .action-svg-btn:hover {
+      opacity: 0.65;
+    }
+
+    .action-svg-btn.liked {
+      color: var(--ig-like);
+      animation: likePop 0.28s ease;
+    }
+
+    @keyframes likePop {
+      0% { transform: scale(1); }
+      40% { transform: scale(1.28); }
+      100% { transform: scale(1); }
+    }
+
+    .post-likes-text {
+      font-size: 14px;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .post-time-text {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+      color: var(--ig-text-secondary);
+    }
+
+    .post-comment-form {
+      border-top: 1px solid var(--ig-separator-soft);
+      padding: 10px 16px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .post-comment-input {
+      flex: 1;
+      border: 0;
+      background: transparent;
+      color: var(--ig-text);
+      font-size: 14px;
+      line-height: 18px;
+      padding: 4px 0;
+      min-width: 0;
+    }
+
+    .post-comment-input::placeholder {
+      color: var(--ig-text-secondary);
+    }
+
+    .post-comment-input:focus {
+      outline: none;
+    }
+
+    .post-submit-btn {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ig-primary);
+      opacity: 0.4;
+      pointer-events: none;
+      transition: opacity 0.15s ease;
+    }
+
+    .post-submit-btn.ready {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    /* ============================================================
+       Story Viewer Modal
+       ============================================================ */
+    .story-modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: #1a1a1a;
+      z-index: 120;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .story-modal-backdrop.open {
+      display: flex;
+    }
+
+    .story-card {
+      position: relative;
+      width: 100%;
+      max-width: 400px;
+      height: min(88vh, 710px);
+      border-radius: 10px;
+      overflow: hidden;
+      background: #000000;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .story-image {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .story-scrim-top {
+      position: absolute;
+      inset: 0 0 auto 0;
+      height: 110px;
+      background: linear-gradient(to bottom, rgba(0, 0, 0, 0.62), transparent);
+      pointer-events: none;
+    }
+
+    .story-scrim-bottom {
+      position: absolute;
+      inset: auto 0 0 0;
+      height: 130px;
+      background: linear-gradient(to top, rgba(0, 0, 0, 0.72), transparent);
+      pointer-events: none;
+    }
+
+    .story-top {
+      position: relative;
+      z-index: 3;
+      padding: 12px 14px;
+    }
+
+    .story-progress-bars {
+      display: flex;
+      gap: 4px;
+      margin-bottom: 12px;
+    }
+
+    .story-bar-track {
+      flex: 1;
+      height: 2px;
+      border-radius: 2px;
+      background: rgba(255, 255, 255, 0.35);
+      overflow: hidden;
+    }
+
+    .story-bar-fill {
+      height: 100%;
+      width: 0%;
+      background: #ffffff;
+    }
+
+    .story-header-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      color: #ffffff;
+    }
+
+    .story-user-info {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 14px;
+    }
+
+    .story-user-info img {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+
+    .story-time {
+      opacity: 0.78;
+      font-weight: 400;
+    }
+
+    .story-tap-zones {
+      position: relative;
+      z-index: 2;
+      flex: 1;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+    }
+
+    .story-caption-area {
+      position: relative;
+      z-index: 3;
+      padding: 0 16px 14px;
+      color: #ffffff;
+      font-size: 14px;
+      text-shadow: 0 1px 4px rgba(0, 0, 0, 0.6);
+    }
+
+    .story-reply-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .story-reply-input {
+      flex: 1;
+      height: 40px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.55);
+      background: rgba(0, 0, 0, 0.25);
+      color: #ffffff;
+      padding: 0 16px;
+      font-size: 14px;
+    }
+
+    .story-reply-input::placeholder {
+      color: rgba(255, 255, 255, 0.85);
+    }
+
+    /* ============================================================
+       Simple List / Action Sheet Modal (Followers / Options)
+       ============================================================ */
+    .simple-dialog {
+      width: 100%;
+      max-width: 400px;
+      background: var(--ig-elevated);
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: var(--ig-shadow);
+      animation: popIn 0.16s ease;
+    }
+
+    .simple-dialog-header {
+      height: 44px;
+      border-bottom: 1px solid var(--ig-separator);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      font-size: 16px;
+      font-weight: 600;
+    }
+
+    .simple-dialog-close {
+      position: absolute;
+      right: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 30px;
+      height: 30px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--ig-text);
+    }
+
+    .user-list {
+      max-height: 380px;
+      overflow-y: auto;
+      padding: 8px 0;
+    }
+
+    .user-list-item {
+      padding: 8px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .user-list-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .user-list-text {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .user-list-handle {
+      font-size: 14px;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .user-list-name {
+      font-size: 13px;
+      color: var(--ig-text-secondary);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .sheet-item {
+      width: 100%;
+      height: 48px;
+      border-bottom: 1px solid var(--ig-separator);
+      font-size: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background-color 0.12s ease;
+    }
+
+    .sheet-item:last-child {
+      border-bottom: 0;
+    }
+
+    .sheet-item:hover {
+      background: var(--ig-nav-hover);
+    }
+
+    .sheet-item.danger {
+      color: var(--ig-danger);
+      font-weight: 700;
+    }
+
+    /* Toast */
+    .ig-toast {
+      position: fixed;
+      bottom: 68px;
+      left: 50%;
+      transform: translateX(-50%) translateY(16px);
+      background: var(--ig-toast-bg);
+      color: var(--ig-toast-text);
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 500;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 200;
+      white-space: nowrap;
+    }
+
+    .ig-toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* ============================================================
+       Responsive Breakpoints (Instagram Exact)
+       ============================================================ */
+    /* Tablet icon-only rail */
+    @media (max-width: 1263px) {
+      .sidebar {
+        width: 72px;
+        align-items: center;
+      }
+
+      .sidebar-logo {
+        padding: 25px 0 16px;
+        justify-content: center;
+      }
+
+      .sidebar-logo .wordmark {
+        display: none;
+      }
+
+      .sidebar-logo .glyph {
+        display: block;
+      }
+
+      .nav-item {
+        width: 48px;
+        justify-content: center;
+        padding: 12px;
+      }
+
+      .nav-label {
+        display: none;
+      }
+
+      .main-content {
+        margin-left: 72px;
+      }
+    }
+
+    /* Mobile layout */
+    @media (max-width: 767px) {
+      .app-shell {
+        flex-direction: column;
+      }
+
+      .sidebar {
+        display: none;
+      }
+
+      .mobile-header {
+        display: flex;
+        width: 100%;
+      }
+
+      .mobile-bottom-nav {
+        display: flex;
+      }
+
+      .main-content {
+        margin-left: 0;
+        width: 100%;
+        padding: 14px 0 64px;
+      }
+
+      .profile-header {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        padding: 0 16px;
+        margin-bottom: 14px;
+      }
+
+      .profile-header .desktop-only {
+        display: none;
+      }
+
+      .mobile-top-row {
+        display: flex;
+        align-items: center;
+        width: 100%;
+        gap: 18px;
+      }
+
+      .story-ring-btn {
+        width: 86px;
+        height: 86px;
+        padding: 3px;
+        flex-shrink: 0;
+      }
+
+      .story-ring-inner {
+        padding: 2.5px;
+      }
+
+      .profile-info {
+        width: 100%;
+        gap: 12px;
+      }
+
+      .mobile-stats-strip {
+        display: flex;
+        flex: 1;
+        min-width: 0;
+        justify-content: space-around;
+        text-align: center;
+        gap: 6px;
+      }
+
+      .mobile-stat-btn {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 1px;
+        white-space: nowrap;
+      }
+
+      .mobile-stat-btn .stat-count {
+        font-size: 15px;
+        line-height: 20px;
+        white-space: nowrap;
+      }
+
+      .mobile-stat-btn .stat-label {
+        font-size: 12px;
+        color: var(--ig-text);
+      }
+
+      .mobile-bio-container {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        gap: 12px;
+      }
+
+      .mobile-actions {
+        display: grid;
+        grid-template-columns: 1fr 1fr 32px;
+        gap: 6px;
+        width: 100%;
+      }
+
+      .highlights-section {
+        padding: 0 14px;
+        margin-bottom: 12px;
+      }
+
+      .highlights-list {
+        gap: 16px;
+      }
+
+      .highlight-btn {
+        width: 64px;
+        gap: 6px;
+      }
+
+      .highlight-ring {
+        width: 64px;
+        height: 64px;
+        padding: 2px;
+      }
+
+      .highlight-label {
+        font-size: 12px;
+        max-width: 68px;
+      }
+
+      .profile-tabs {
+        gap: 0;
+      }
+
+      .tab-btn {
+        flex: 1;
+        justify-content: center;
+        height: 44px;
+        border-top: 0;
+        border-bottom: 1px solid transparent;
+        margin-top: 0;
+      }
+
+      .tab-btn.active {
+        border-top: 0;
+        border-bottom-color: var(--ig-text);
+      }
+
+      .tab-btn svg {
+        width: 22px;
+        height: 22px;
+      }
+
+      .tab-text {
+        display: none;
+      }
+
+      .media-grid {
+        gap: 2px;
+      }
+
+      .ig-footer {
+        display: none;
+      }
+
+      /* Mobile Post Modal becomes vertical sheet */
+      .modal-backdrop {
+        padding: 12px;
+      }
+
+      .modal-nav-btn {
+        display: none;
+      }
+
+      .post-dialog {
+        grid-template-columns: 1fr;
+        max-height: 92vh;
+        overflow-y: auto;
+      }
+
+      .post-media-pane {
+        min-height: 260px;
+      }
+
+      .post-side-pane {
+        border-left: 0;
+        max-height: none;
+      }
+
+      .post-comments-scroll {
+        max-height: 220px;
+      }
+
+      .story-card {
+        max-width: 100%;
+        height: 92vh;
+        border-radius: 12px;
+      }
+
+      .story-modal-backdrop .modal-close-btn {
+        top: 62px;
+        right: 26px;
+        width: 30px;
+        height: 30px;
+      }
+
+      #storyPauseBtn {
+        margin-right: 28px;
+      }
+    }
+
+    @media (min-width: 768px) {
+      .mobile-top-row {
+        display: contents;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="app-shell">
+    <!-- ==================== DESKTOP SIDEBAR ==================== -->
+    <aside class="sidebar" aria-label="Navigasi Instagram">
+      <a href="#top" class="sidebar-logo" aria-label="Instagram Beranda">
+        <!-- Instagram Wordmark SVG -->
+        <svg class="wordmark" viewBox="0 0 112 32" aria-hidden="true">
+          <text x="0" y="25" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="700" font-size="27" letter-spacing="-0.8">Instagram</text>
+        </svg>
+        <!-- Compact Glyph for Tablet Rail -->
+        <svg class="glyph" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+          <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+          <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+        </svg>
+      </a>
+
+      <nav class="sidebar-nav">
+        <button class="nav-item" type="button" data-nav="Beranda">
+          <span class="nav-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+              <path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5.5v-6.5h-5V21H4a1 1 0 0 1-1-1v-9.5z"></path>
+            </svg>
+          </span>
+          <span class="nav-label">Beranda</span>
+        </button>
+
+        <button class="nav-item" type="button" data-nav="Cari">
+          <span class="nav-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <circle cx="11" cy="11" r="7.5"></circle>
+              <line x1="16.5" y1="16.5" x2="21" y2="21"></line>
+            </svg>
+          </span>
+          <span class="nav-label">Cari</span>
+        </button>
+
+        <button class="nav-item" type="button" data-nav="Jelajahi">
+          <span class="nav-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="9.5"></circle>
+              <polygon points="16 8 14 14 8 16 10 10 16 8"></polygon>
+            </svg>
+          </span>
+          <span class="nav-label">Jelajahi</span>
+        </button>
+
+        <button class="nav-item" type="button" id="sidebarReelsBtn">
+          <span class="nav-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+              <rect x="3" y="3" width="18" height="18" rx="4"></rect>
+              <line x1="3" y1="8.5" x2="21" y2="8.5"></line>
+              <line x1="8.5" y1="3" x2="11" y2="8.5"></line>
+              <line x1="14.5" y1="3" x2="17" y2="8.5"></line>
+              <polygon points="10 12 16 15 10 18 10 12" fill="currentColor" stroke="none"></polygon>
+            </svg>
+          </span>
+          <span class="nav-label">Reels</span>
+        </button>
+
+        <button class="nav-item" type="button" data-nav="Pesan">
+          <span class="nav-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+              <path d="M21.5 3.5L9.5 13.5"></path>
+              <path d="M21.5 3.5l-6.5 18-5.5-8-8-5.5 20-4.5z"></path>
+            </svg>
+            <span class="nav-dot" aria-hidden="true"></span>
+          </span>
+          <span class="nav-label">Pesan</span>
+        </button>
+
+        <button class="nav-item" type="button" data-nav="Notifikasi">
+          <span class="nav-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+            </svg>
+            <span class="nav-dot" aria-hidden="true"></span>
+          </span>
+          <span class="nav-label">Notifikasi</span>
+        </button>
+
+        <button class="nav-item" type="button" data-nav="Buat">
+          <span class="nav-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <rect x="3" y="3" width="18" height="18" rx="4.5"></rect>
+              <line x1="12" y1="7.5" x2="12" y2="16.5"></line>
+              <line x1="7.5" y1="12" x2="16.5" y2="12"></line>
+            </svg>
+          </span>
+          <span class="nav-label">Buat</span>
+        </button>
+
+        <button class="nav-item active" type="button" id="sidebarProfileBtn">
+          <span class="nav-icon-wrap">
+            <img src="assets/avatar.jpg" alt="Profil Nadia Pratama" class="nav-avatar" />
+          </span>
+          <span class="nav-label">Profil</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <button class="nav-item" type="button" id="themeToggleBtn" aria-label="Ganti mode terang atau gelap">
+          <span class="nav-icon-wrap" id="themeIconWrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+          </span>
+          <span class="nav-label" id="themeToggleLabel">Mode Gelap</span>
+        </button>
+        <button class="nav-item" type="button" id="sidebarMoreBtn">
+          <span class="nav-icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </span>
+          <span class="nav-label">Lainnya</span>
+        </button>
+      </div>
+    </aside>
+
+    <!-- ==================== MOBILE TOP HEADER ==================== -->
+    <header class="mobile-header">
+      <div class="mobile-header-left">
+        <button class="icon-btn" type="button" aria-label="Kembali" data-nav="Beranda">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="15 18 9 12 15 6"></polyline>
+          </svg>
+        </button>
+      </div>
+      <div class="mobile-header-title">
+        <span>nadia.pratama</span>
+        <svg class="verified-badge" style="width:15px;height:15px;" viewBox="0 0 24 24" aria-label="Terverifikasi">
+          <path fill="#0095F6" d="M12 2l2.4 1.9 3-.3 1.2 2.8 2.8 1.2-.3 3L23 13l-1.9 2.4.3 3-2.8 1.2-1.2 2.8-3-.3L12 24l-2.4-1.9-3 .3-1.2-2.8-2.8-1.2.3-3L1 13l1.9-2.4-.3-3 2.8-1.2 1.2-2.8 3 .3L12 2z" transform="translate(0 -1) scale(1 0.96)"/>
+          <path fill="#fff" d="M10.4 15.8L6.8 12.2l1.4-1.4 2.2 2.2 5.4-5.4 1.4 1.4-6.8 6.8z"/>
+        </svg>
+      </div>
+      <div class="mobile-header-right">
+        <button class="icon-btn" type="button" id="mobileThemeBtn" aria-label="Ganti tema">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <button class="icon-btn" type="button" id="mobileMoreBtn" aria-label="Opsi lainnya">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+            <circle cx="5" cy="12" r="1.8"></circle>
+            <circle cx="12" cy="12" r="1.8"></circle>
+            <circle cx="19" cy="12" r="1.8"></circle>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- ==================== MAIN CONTENT ==================== -->
+    <main class="main-content" id="top">
+      <div class="profile-container">
+        <!-- Profile Header -->
+        <header class="profile-header">
+          <div class="mobile-top-row">
+            <div class="avatar-column">
+              <button class="story-ring-btn" type="button" id="profileStoryBtn" aria-label="Lihat cerita nadia.pratama">
+                <span class="story-ring-inner">
+                  <img src="assets/avatar.jpg" alt="Foto profil Nadia Pratama" class="profile-avatar" />
+                </span>
+              </button>
+            </div>
+
+            <!-- Mobile Stats Right of Avatar -->
+            <div class="mobile-stats-strip">
+              <button class="mobile-stat-btn" type="button" id="mobilePostsStat">
+                <span class="stat-count">148</span>
+                <span class="stat-label">kiriman</span>
+              </button>
+              <button class="mobile-stat-btn" type="button" id="mobileFollowersStat">
+                <span class="stat-count js-followers-compact">28,4 rb</span>
+                <span class="stat-label">pengikut</span>
+              </button>
+              <button class="mobile-stat-btn" type="button" id="mobileFollowingStat">
+                <span class="stat-count">612</span>
+                <span class="stat-label">mengikuti</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Desktop Right Column -->
+          <section class="profile-info desktop-only" aria-label="Informasi profil">
+            <div class="profile-title-row">
+              <div class="username-wrap">
+                <h1 class="profile-username">nadia.pratama</h1>
+                <svg class="verified-badge" viewBox="0 0 24 24" role="img" aria-label="Akun terverifikasi">
+                  <path fill="#0095F6" d="M12 2l2.4 1.9 3-.3 1.2 2.8 2.8 1.2-.3 3L23 13l-1.9 2.4.3 3-2.8 1.2-1.2 2.8-3-.3L12 24l-2.4-1.9-3 .3-1.2-2.8-2.8-1.2.3-3L1 13l1.9-2.4-.3-3 2.8-1.2 1.2-2.8 3 .3L12 2z" transform="translate(0 -1) scale(1 0.96)"/>
+                  <path fill="#fff" d="M10.4 15.8L6.8 12.2l1.4-1.4 2.2 2.2 5.4-5.4 1.4 1.4-6.8 6.8z"/>
+                </svg>
+              </div>
+              <div class="profile-actions">
+                <button class="btn-ig btn-ig-primary js-follow-btn" id="desktopFollowBtn" type="button">Ikuti</button>
+                <button class="btn-ig btn-ig-secondary js-message-btn" id="desktopMessageBtn" type="button">Kirim pesan</button>
+                <button class="btn-ig btn-ig-secondary btn-ig-icon js-suggest-btn" type="button" aria-label="Akun disarankan">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="8.5" cy="7" r="4"></circle>
+                    <line x1="20" y1="8" x2="20" y2="14"></line>
+                    <line x1="23" y1="11" x2="17" y2="11"></line>
+                  </svg>
+                </button>
+                <button class="btn-more-desktop" id="desktopMoreBtn" type="button" aria-label="Opsi profil">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                    <circle cx="5" cy="12" r="1.6"></circle>
+                    <circle cx="12" cy="12" r="1.6"></circle>
+                    <circle cx="19" cy="12" r="1.6"></circle>
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+            <ul class="profile-stats">
+              <li>
+                <button type="button" id="desktopPostsStat">
+                  <span class="stat-count">148</span>
+                  <span class="stat-label">kiriman</span>
+                </button>
+              </li>
+              <li>
+                <button type="button" id="desktopFollowersStat">
+                  <span class="stat-count js-followers-compact">28,4 rb</span>
+                  <span class="stat-label">pengikut</span>
+                </button>
+              </li>
+              <li>
+                <button type="button" id="desktopFollowingStat">
+                  <span class="stat-count">612</span>
+                  <span class="stat-label">mengikuti</span>
+                </button>
+              </li>
+            </ul>
+
+            <div class="profile-bio">
+              <span class="bio-name">Nadia Pratama</span>
+              <a href="#threads" class="threads-pill" data-nav="Threads @nadia.pratama">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+                  <path d="M19 12a7 7 0 1 0-2.5 5.4"></path>
+                  <path d="M15.5 12c0 2.5-1.5 4-3.5 4s-3.5-1.3-3.5-3.2c0-2 1.7-3.3 3.9-3.3 2 0 3.5.9 3.5 2.5"></path>
+                  <path d="M15.5 12v1.5c0 1.4.8 2.3 1.9 2.3 1.2 0 1.9-1.1 1.9-3.1"></path>
+                </svg>
+                <span>nadia.pratama</span>
+              </a>
+              <span class="bio-category">Fotografer</span>
+              <p class="bio-text">Visual storyteller &amp; analog photographer
+Jakarta • Bali • Available for editorial &amp; travel</p>
+              <a href="#linktree" class="bio-link" id="bioLinkBtn">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
+                  <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+                </svg>
+                <span>linktr.ee/nadiapratama</span>
+              </a>
+              <div class="mutual-line">
+                Diikuti oleh <strong>dimas.w</strong>, <strong>citra_k</strong> dan <strong>14 lainnya</strong>
+              </div>
+            </div>
+          </section>
+
+          <!-- Mobile Bio & Action Buttons -->
+          <div class="mobile-bio-container">
+            <div class="profile-bio">
+              <span class="bio-name">Nadia Pratama</span>
+              <span class="bio-category">Fotografer</span>
+              <p class="bio-text">Visual storyteller &amp; analog photographer
+Jakarta • Bali • Available for editorial &amp; travel</p>
+              <a href="#linktree" class="bio-link">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
+                  <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+                </svg>
+                <span>linktr.ee/nadiapratama</span>
+              </a>
+              <div class="mutual-line" style="margin-top:6px;">
+                Diikuti oleh <strong>dimas.w</strong>, <strong>citra_k</strong> dan <strong>14 lainnya</strong>
+              </div>
+            </div>
+
+            <div class="mobile-actions">
+              <button class="btn-ig btn-ig-primary js-follow-btn" id="mobileFollowBtn" type="button">Ikuti</button>
+              <button class="btn-ig btn-ig-secondary js-message-btn" id="mobileMessageBtn" type="button">Kirim pesan</button>
+              <button class="btn-ig btn-ig-secondary btn-ig-icon js-suggest-btn" type="button" aria-label="Akun disarankan">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="8.5" cy="7" r="4"></circle>
+                  <line x1="20" y1="8" x2="20" y2="14"></line>
+                  <line x1="23" y1="11" x2="17" y2="11"></line>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </header>
+
+        <!-- Story Highlights -->
+        <section class="highlights-section" aria-label="Sorotan cerita">
+          <ul class="highlights-list" id="highlightsList"></ul>
+        </section>
+
+        <!-- Tabs -->
+        <nav class="profile-tabs" role="tablist" aria-label="Tab profil">
+          <button class="tab-btn active" type="button" role="tab" aria-selected="true" data-tab="posts" id="tabPosts">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="3" width="18" height="18"></rect>
+              <line x1="9" y1="3" x2="9" y2="21"></line>
+              <line x1="15" y1="3" x2="15" y2="21"></line>
+              <line x1="3" y1="9" x2="21" y2="9"></line>
+              <line x1="3" y1="15" x2="21" y2="15"></line>
+            </svg>
+            <span class="tab-text">Postingan</span>
+          </button>
+
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab="reels" id="tabReels">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+              <rect x="3" y="3" width="18" height="18" rx="4"></rect>
+              <line x1="3" y1="8.5" x2="21" y2="8.5"></line>
+              <line x1="8.5" y1="3" x2="11" y2="8.5"></line>
+              <line x1="14.5" y1="3" x2="17" y2="8.5"></line>
+              <polygon points="10 12 16 15 10 18 10 12" fill="currentColor" stroke="none"></polygon>
+            </svg>
+            <span class="tab-text">Reels</span>
+          </button>
+
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab="saved" id="tabSaved">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+              <polygon points="20 21 12 14.44 4 21 4 3 20 3 20 21"></polygon>
+            </svg>
+            <span class="tab-text">Tersimpan</span>
+          </button>
+
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab="tagged" id="tabTagged">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+              <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+            <span class="tab-text">Ditandai</span>
+          </button>
+        </nav>
+
+        <!-- Grid Area -->
+        <section class="media-grid" id="mediaGrid" aria-label="Galeri foto"></section>
+
+        <!-- Footer -->
+        <footer class="ig-footer">
+          <div class="footer-links">
+            <a href="#meta">Meta</a>
+            <a href="#tentang">Tentang</a>
+            <a href="#blog">Blog</a>
+            <a href="#pekerjaan">Pekerjaan</a>
+            <a href="#bantuan">Bantuan</a>
+            <a href="#api">API</a>
+            <a href="#privasi">Privasi</a>
+            <a href="#ketentuan">Ketentuan</a>
+            <a href="#lokasi">Lokasi</a>
+            <a href="#threads">Threads</a>
+          </div>
+          <div class="footer-meta">
+            <span>Bahasa Indonesia ▾</span>
+            <span>© 2026 Instagram</span>
+          </div>
+        </footer>
+      </div>
+    </main>
+
+    <!-- ==================== MOBILE BOTTOM NAV ==================== -->
+    <nav class="mobile-bottom-nav" aria-label="Navigasi bawah">
+      <button type="button" aria-label="Beranda" data-nav="Beranda">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+          <path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5.5v-6.5h-5V21H4a1 1 0 0 1-1-1v-9.5z"></path>
+        </svg>
+      </button>
+      <button type="button" aria-label="Cari" data-nav="Cari">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <circle cx="11" cy="11" r="7.5"></circle>
+          <line x1="16.5" y1="16.5" x2="21" y2="21"></line>
+        </svg>
+      </button>
+      <button type="button" aria-label="Buat" data-nav="Buat">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <rect x="3" y="3" width="18" height="18" rx="4.5"></rect>
+          <line x1="12" y1="7.5" x2="12" y2="16.5"></line>
+          <line x1="7.5" y1="12" x2="16.5" y2="12"></line>
+        </svg>
+      </button>
+      <button type="button" aria-label="Reels" id="mobileReelsBtn">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+          <rect x="3" y="3" width="18" height="18" rx="4"></rect>
+          <line x1="3" y1="8.5" x2="21" y2="8.5"></line>
+          <line x1="8.5" y1="3" x2="11" y2="8.5"></line>
+          <line x1="14.5" y1="3" x2="17" y2="8.5"></line>
+          <polygon points="10 12 16 15 10 18 10 12" fill="currentColor" stroke="none"></polygon>
+        </svg>
+      </button>
+      <button type="button" aria-label="Profil" id="mobileProfileBtn">
+        <img src="assets/avatar.jpg" alt="Profil" style="width:26px;height:26px;border-radius:50%;object-fit:cover;border:1.5px solid var(--ig-text);" />
+      </button>
+    </nav>
+  </div>
+
+  <!-- ==================== POST DETAIL MODAL ==================== -->
+  <div class="modal-backdrop" id="postModal" role="dialog" aria-modal="true" aria-label="Detail kiriman">
+    <button class="modal-close-btn" id="postModalClose" type="button" aria-label="Tutup">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+        <line x1="18" y1="6" x2="6" y2="18"></line>
+        <line x1="6" y1="6" x2="18" y2="18"></line>
+      </svg>
+    </button>
+    <button class="modal-nav-btn prev" id="postPrevBtn" type="button" aria-label="Kiriman sebelumnya">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="15 18 9 12 15 6"></polyline>
+      </svg>
+    </button>
+    <button class="modal-nav-btn next" id="postNextBtn" type="button" aria-label="Kiriman berikutnya">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="9 18 15 12 9 6"></polyline>
+      </svg>
+    </button>
+
+    <article class="post-dialog">
+      <div class="post-media-pane" id="postMediaPane" title="Klik dua kali untuk menyukai">
+        <img id="modalPostImg" src="" alt="Foto kiriman" />
+        <svg class="heart-burst" id="modalHeartBurst" viewBox="0 0 24 24" fill="#ffffff" aria-hidden="true">
+          <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+        </svg>
+      </div>
+
+      <div class="post-side-pane">
+        <div class="post-side-header">
+          <div class="post-author-group">
+            <img src="assets/avatar.jpg" alt="nadia.pratama" class="post-mini-avatar" />
+            <div class="post-author-meta">
+              <div class="post-author-line">
+                <span>nadia.pratama</span>
+                <svg class="verified-badge" style="width:14px;height:14px;" viewBox="0 0 24 24">
+                  <path fill="#0095F6" d="M12 2l2.4 1.9 3-.3 1.2 2.8 2.8 1.2-.3 3L23 13l-1.9 2.4.3 3-2.8 1.2-1.2 2.8-3-.3L12 24l-2.4-1.9-3 .3-1.2-2.8-2.8-1.2.3-3L1 13l1.9-2.4-.3-3 2.8-1.2 1.2-2.8 3 .3L12 2z" transform="translate(0 -1) scale(1 0.96)"/>
+                  <path fill="#fff" d="M10.4 15.8L6.8 12.2l1.4-1.4 2.2 2.2 5.4-5.4 1.4 1.4-6.8 6.8z"/>
+                </svg>
+              </div>
+              <span class="post-location" id="modalPostLocation"></span>
+            </div>
+          </div>
+          <button class="icon-btn" id="modalOptionsBtn" type="button" aria-label="Opsi kiriman">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <circle cx="5" cy="12" r="1.6"></circle>
+              <circle cx="12" cy="12" r="1.6"></circle>
+              <circle cx="19" cy="12" r="1.6"></circle>
+            </svg>
+          </button>
+        </div>
+
+        <div class="post-comments-scroll" id="modalCommentsList"></div>
+
+        <div class="post-actions-box">
+          <div class="post-action-bar">
+            <div class="post-action-left">
+              <button class="action-svg-btn" id="modalLikeBtn" type="button" aria-label="Suka">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+                  <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                </svg>
+              </button>
+              <button class="action-svg-btn" id="modalCommentFocusBtn" type="button" aria-label="Komentar">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+                  <path d="M20.656 17.008a9.993 9.993 0 1 0-3.59 3.615L22 22Z"></path>
+                </svg>
+              </button>
+              <button class="action-svg-btn" id="modalShareBtn" type="button" aria-label="Bagikan">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+                  <line x1="22" y1="3" x2="9.218" y2="10.083"></line>
+                  <polygon points="11.698 20.334 22 3.001 2 3.001 9.218 10.084 11.698 20.334"></polygon>
+                </svg>
+              </button>
+            </div>
+            <button class="action-svg-btn" id="modalSaveBtn" type="button" aria-label="Simpan">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+                <polygon points="20 21 12 14.44 4 21 4 3 20 3 20 21"></polygon>
+              </svg>
+            </button>
+          </div>
+          <div class="post-likes-text" id="modalLikesCount"></div>
+          <div class="post-time-text" id="modalPostTime"></div>
+        </div>
+
+        <form class="post-comment-form" id="modalCommentForm">
+          <input type="text" class="post-comment-input" id="modalCommentInput" placeholder="Tambahkan komentar..." autocomplete="off" />
+          <button type="submit" class="post-submit-btn" id="modalCommentSubmit">Kirim</button>
+        </form>
+      </div>
+    </article>
+  </div>
+
+  <!-- ==================== STORY VIEWER MODAL ==================== -->
+  <div class="story-modal-backdrop" id="storyModal" role="dialog" aria-modal="true" aria-label="Penampil cerita">
+    <button class="modal-close-btn" id="storyModalClose" type="button" aria-label="Tutup cerita">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+        <line x1="18" y1="6" x2="6" y2="18"></line>
+        <line x1="6" y1="6" x2="18" y2="18"></line>
+      </svg>
+    </button>
+    <div class="story-card">
+      <img src="" alt="Cerita" class="story-image" id="storyImage" />
+      <div class="story-scrim-top"></div>
+      <div class="story-scrim-bottom"></div>
+
+      <div class="story-top">
+        <div class="story-progress-bars" id="storyProgressBars"></div>
+        <div class="story-header-row">
+          <div class="story-user-info">
+            <img src="assets/avatar.jpg" alt="nadia.pratama" />
+            <strong id="storyTitleText">nadia.pratama</strong>
+            <span class="story-time" id="storyTimeText">3 jam</span>
+          </div>
+          <button id="storyPauseBtn" type="button" aria-label="Jeda cerita" style="color:#fff;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+              <rect x="6" y="4" width="4" height="16"></rect>
+              <rect x="14" y="4" width="4" height="16"></rect>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="story-tap-zones">
+        <div id="storyTapPrev" aria-label="Cerita sebelumnya"></div>
+        <div id="storyTapNext" aria-label="Cerita berikutnya"></div>
+      </div>
+
+      <div class="story-caption-area">
+        <div id="storyCaptionText"></div>
+        <form class="story-reply-row" id="storyReplyForm">
+          <input type="text" class="story-reply-input" id="storyReplyInput" placeholder="Balas cerita nadia.pratama..." />
+          <button type="submit" style="color:#fff;display:flex;align-items:center;" aria-label="Kirim balasan">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+              <line x1="22" y1="3" x2="9.218" y2="10.083"></line>
+              <polygon points="11.698 20.334 22 3.001 2 3.001 9.218 10.084 11.698 20.334"></polygon>
+            </svg>
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== SIMPLE LIST / OPTIONS MODAL ==================== -->
+  <div class="modal-backdrop" id="simpleModal" role="dialog" aria-modal="true" style="padding:16px;">
+    <div class="simple-dialog" id="simpleDialogContent"></div>
+  </div>
+
+  <!-- Toast -->
+  <div class="ig-toast" id="igToast" role="status" aria-live="polite"></div>
+
+  <script>
+    (() => {
+      // ============================================================
+      // Data Model
+      // ============================================================
+      const AVATAR_SRC = "assets/avatar.jpg";
+
+      const POSTS = [
+        {
+          id: "p1",
+          image: "assets/post1.jpg",
+          alt: "Iced latte dan croissant di meja travertine pagi hari",
+          location: "Senopati, Jakarta Selatan",
+          caption: "Ritual pagi sebelum mulai motret. Cahaya matahari jam 8 pagi selalu paling jujur. #jakartacoffee #portra400 #minimalist",
+          likes: 3482,
+          liked: false,
+          saved: true,
+          type: "carousel",
+          time: "2 hari yang lalu",
+          views: "28,4 rb",
+          tagged: false,
+          comments: [
+            { user: "citra_k", color: "#c08457", text: "Lighting-nya cakep banget kak, ini di kafe mana?", time: "2h" },
+            { user: "dimas.w", color: "#4f6d7a", text: "Croissant-nya kelihatan renyah parah 😭", time: "1h" }
+          ]
+        },
+        {
+          id: "p2",
+          image: "assets/post2.jpg",
+          alt: "Tebing kapur dan ombak Uluwatu Bali saat golden hour",
+          location: "Uluwatu, Bali",
+          caption: "Nungguin matahari turun di ujung tebing. Anginnya kencang tapi warnanya nggak pernah gagal. #uluwatu #balisunset #travelphotography",
+          likes: 5891,
+          liked: true,
+          saved: true,
+          type: "reel",
+          time: "5 hari yang lalu",
+          views: "64,2 rb",
+          tagged: true,
+          comments: [
+            { user: "raka.aditya", color: "#3d7a80", text: "Warna langitnya magis banget Nad!", time: "4h" },
+            { user: "salsa.m", color: "#b56576", text: "Kangen Bali lagi habis lihat ini ✨", time: "3h" }
+          ]
+        },
+        {
+          id: "p3",
+          image: "assets/post3.jpg",
+          alt: "Meja kerja studio dengan kamera mirrorless silver dan rol film 35mm",
+          location: "Kemang Studio",
+          caption: "Persiapan rol film untuk trip akhir pekan. Ada yang masih rutin pakai 35mm? #analogindonesia #35mmfilm #desksetup",
+          likes: 2740,
+          liked: false,
+          saved: false,
+          type: "photo",
+          time: "1 minggu yang lalu",
+          views: "19,1 rb",
+          tagged: false,
+          comments: [
+            { user: "reza.analog", color: "#6d597a", text: "Masih dong! Tim Gold 200 atau Portra nih?", time: "6h" }
+          ]
+        },
+        {
+          id: "p4",
+          image: "assets/post4.jpg",
+          alt: "Jalanan Jakarta sore hari setelah hujan dengan pantulan lampu kafe",
+          location: "Blok M, Jakarta",
+          caption: "Jakarta paling romantis 15 menit setelah hujan reda. #jakarta #streetphotography #afterrain",
+          likes: 6124,
+          liked: false,
+          saved: true,
+          type: "reel",
+          time: "2 minggu yang lalu",
+          views: "82,7 rb",
+          tagged: true,
+          comments: [
+            { user: "fajar_nug", color: "#355070", text: "Frame yang tenang banget. Favorit!", time: "1m" },
+            { user: "tania.s", color: "#a47148", text: "Tone hangatnya pas banget sama suasana hujan", time: "1m" }
+          ]
+        },
+        {
+          id: "p5",
+          image: "assets/post5.jpg",
+          alt: "Sawah terasering Tegallalang Ubud disinari kabut pagi",
+          location: "Tegallalang, Ubud",
+          caption: "Berangkat jam 5 pagi cuma buat ngejar kabut dan sinar pertama di sela pohon kelapa. Worth it banget. #ubud #bali #sunrise",
+          likes: 4930,
+          liked: false,
+          saved: false,
+          type: "photo",
+          time: "3 minggu yang lalu",
+          views: "41,5 rb",
+          tagged: false,
+          comments: [
+            { user: "bima.putra", color: "#2d6a4f", text: "Cahaya tembus kabutnya gila sih, bersih banget!", time: "2m" }
+          ]
+        },
+        {
+          id: "p6",
+          image: "assets/post6.jpg",
+          alt: "Potret jalanan hitam putih trotoar basah dan jendela kafe",
+          location: "Menteng, Jakarta",
+          caption: "Edisi monokrom dari sore yang sama. Kadang tanpa warna, ceritanya justru lebih kerasa. #blackandwhite #bnwjakarta #filmgrain",
+          likes: 2319,
+          liked: false,
+          saved: false,
+          type: "photo",
+          time: "1 bulan yang lalu",
+          views: "14,8 rb",
+          tagged: false,
+          comments: [
+            { user: "galih.lens", color: "#4a4e69", text: "Kontrasnya asik banget kak!", time: "3m" }
+          ]
+        },
+        {
+          id: "p7",
+          image: "assets/post7.jpg",
+          alt: "Potret Nadia Pratama memegang kamera di bawah sinar golden hour",
+          location: "Canggu, Bali",
+          caption: "Di balik lensa, sekali-sekali gantian difotoin. Terima kasih untuk semua kolaborasi seru bulan ini 🤍 #behindthelens #portrait",
+          likes: 7412,
+          liked: false,
+          saved: false,
+          type: "carousel",
+          time: "1 bulan yang lalu",
+          views: "95,3 rb",
+          tagged: true,
+          comments: [
+            { user: "citra_k", color: "#c08457", text: "Natural banget senyumnya Nad! ❤️", time: "4m" },
+            { user: "ayu.laras", color: "#9c6644", text: "Inspirasi terus yaa kak!", time: "4m" }
+          ]
+        },
+        {
+          id: "p8",
+          image: "assets/post8.jpg",
+          alt: "Detail siluet pura di atas tebing Uluwatu menghadap samudra",
+          location: "Pura Luhur Uluwatu",
+          caption: "Detail kecil di kejauhan saat langit mulai berubah keemasan. #uluwatutemple #explorebali",
+          likes: 3180,
+          liked: false,
+          saved: false,
+          type: "reel",
+          time: "2 bulan yang lalu",
+          views: "37,6 rb",
+          tagged: false,
+          comments: [
+            { user: "dinda.r", color: "#588157", text: "Komposisinya rapi banget", time: "6m" }
+          ]
+        },
+        {
+          id: "p9",
+          image: "assets/post9.jpg",
+          alt: "Close-up kamera mirrorless silver dan gulungan film 35mm di meja kayu",
+          location: "Jakarta Studio",
+          caption: "Teman perjalanan setia sejak 2022. Ada bekas gores, tapi setiap jepretannya punya kenangan. #gear #fujifilm #35mm",
+          likes: 2895,
+          liked: false,
+          saved: false,
+          type: "photo",
+          time: "2 bulan yang lalu",
+          views: "22,9 rb",
+          tagged: false,
+          comments: [
+            { user: "rio_k", color: "#5c6b73", text: "Classic silver memang nggak ada matinya", time: "8m" }
+          ]
+        }
+      ];
+
+      const HIGHLIGHTS = [
+        {
+          id: "h-bali",
+          label: "Bali",
+          cover: "assets/hl_bali.jpg",
+          slides: [
+            { image: "assets/post2.jpg", time: "4 jam", caption: "Sunset terbaik di ujung selatan Bali 🌅" },
+            { image: "assets/post8.jpg", time: "3 jam", caption: "Siluet tebing sebelum gelap." }
+          ]
+        },
+        {
+          id: "h-kopi",
+          label: "Kopi",
+          cover: "assets/hl_coffee.jpg",
+          slides: [
+            { image: "assets/post1.jpg", time: "1 hari", caption: "Spot favorit untuk kerja santai pagi ini ☕" }
+          ]
+        },
+        {
+          id: "h-kamera",
+          label: "Kamera",
+          cover: "assets/hl_gear.jpg",
+          slides: [
+            { image: "assets/post3.jpg", time: "2 hari", caption: "Isi tas kamera minggu ini." },
+            { image: "assets/post9.jpg", time: "2 hari", caption: "Lensa 35mm tetap jadi andalan." }
+          ]
+        },
+        {
+          id: "h-ubud",
+          label: "Ubud",
+          cover: "assets/hl_ubud.jpg",
+          slides: [
+            { image: "assets/post5.jpg", time: "5 hari", caption: "Pagi yang tenang di Tegallalang." },
+            { image: "assets/post4.jpg", time: "4 hari", caption: "Pulang ke Jakarta disambut hujan sore." }
+          ]
+        }
+      ];
+
+      const PROFILE_STORY = [
+        { image: "assets/post5.jpg", time: "3 jam", caption: "Pagi ini masih menikmati udara sejuk di Ubud 🌿" },
+        { image: "assets/post1.jpg", time: "1 jam", caption: "Waktunya ngopi dulu sebelum edit foto." }
+      ];
+
+      const FOLLOWERS_LIST = [
+        { handle: "dimas.w", name: "Dimas Wijaya", color: "#4f6d7a", verified: false, following: true },
+        { handle: "citra_k", name: "Citra Kusuma", color: "#c08457", verified: true, following: true },
+        { handle: "raka.aditya", name: "Raka Aditya", color: "#3d7a80", verified: false, following: false },
+        { handle: "reza.analog", name: "Reza • 35mm Film", color: "#6d597a", verified: false, following: false },
+        { handle: "salsa.m", name: "Salsa Maharani", color: "#b56576", verified: false, following: true },
+        { handle: "fajar_nug", name: "Fajar Nugroho", color: "#355070", verified: false, following: false }
+      ];
+
+      const FOLLOWING_LIST = [
+        { handle: "explorebali", name: "Explore Bali Official", color: "#2d6a4f", verified: true, following: true },
+        { handle: "analog.jakarta", name: "Analog Jakarta Club", color: "#5c6b73", verified: false, following: true },
+        { handle: "citra_k", name: "Citra Kusuma", color: "#c08457", verified: true, following: true },
+        { handle: "kopisenopati", name: "Kopi Senopati", color: "#7f5539", verified: false, following: true },
+        { handle: "galih.lens", name: "Galih Santoso", color: "#4a4e69", verified: false, following: true }
+      ];
+
+      // ============================================================
+      // State
+      // ============================================================
+      let isFollowing = false;
+      let baseFollowers = 28400;
+      let activeTab = "posts";
+      let visiblePosts = [];
+      let currentModalIndex = 0;
+
+      // Story state
+      let activeSlides = [];
+      let currentSlideIdx = 0;
+      let storyTimer = null;
+      let storyProgress = 0;
+      let storyPaused = false;
+      let storyTitle = "nadia.pratama";
+
+      // ============================================================
+      // Helpers
+      // ============================================================
+      function formatCompactID(num) {
+        if (num >= 1000) {
+          const val = (num / 1000).toFixed(1).replace(".", ",");
+          return val.replace(/,0$/, "") + " rb";
+        }
+        return num.toLocaleString("id-ID");
+      }
+
+      function formatFullID(num) {
+        return num.toLocaleString("id-ID");
+      }
+
+      function escapeHtml(str) {
+        return str
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;");
+      }
+
+      function linkifyHashtags(text) {
+        return escapeHtml(text).replace(/(#[\w.]+)/g, '<span class="comment-hashtag">$1</span>');
+      }
+
+      let toastTimeout = null;
+      function showToast(msg) {
+        const toast = document.getElementById("igToast");
+        toast.textContent = msg;
+        toast.classList.add("show");
+        clearTimeout(toastTimeout);
+        toastTimeout = setTimeout(() => toast.classList.remove("show"), 2200);
+      }
+
+      // ============================================================
+      // Render Highlights
+      // ============================================================
+      function renderHighlights() {
+        const list = document.getElementById("highlightsList");
+        list.innerHTML = HIGHLIGHTS.map(h => `
+          <li>
+            <button class="highlight-btn" type="button" data-highlight="${h.id}" aria-label="Buka sorotan ${h.label}">
+              <span class="highlight-ring">
+                <img src="${h.cover}" alt="Sorotan ${h.label}" class="highlight-img" />
+              </span>
+              <span class="highlight-label">${h.label}</span>
+            </button>
+          </li>
+        `).join("");
+
+        list.querySelectorAll("[data-highlight]").forEach(btn => {
+          btn.addEventListener("click", () => {
+            const hl = HIGHLIGHTS.find(item => item.id === btn.dataset.highlight);
+            if (hl) openStory(hl.slides, hl.label);
+          });
+        });
+      }
+
+      // ============================================================
+      // Render Media Grid
+      // ============================================================
+      function getPostsForTab(tab) {
+        if (tab === "posts") return POSTS;
+        if (tab === "reels") return POSTS.filter(p => p.type === "reel" || p.id === "p1" || p.id === "p5" || p.id === "p7");
+        if (tab === "saved") return POSTS.filter(p => p.saved);
+        if (tab === "tagged") return POSTS.filter(p => p.tagged);
+        return POSTS;
+      }
+
+      function renderGrid() {
+        const grid = document.getElementById("mediaGrid");
+        visiblePosts = getPostsForTab(activeTab);
+        grid.classList.toggle("reels-mode", activeTab === "reels");
+
+        if (visiblePosts.length === 0) {
+          const isSaved = activeTab === "saved";
+          grid.innerHTML = `
+            <div class="empty-state">
+              <div class="empty-icon-circle">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  ${isSaved
+                    ? '<polygon points="20 21 12 14.44 4 21 4 3 20 3 20 21"></polygon>'
+                    : '<path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle>'}
+                </svg>
+              </div>
+              <h3>${isSaved ? "Belum ada yang disimpan" : "Belum ada foto yang ditandai"}</h3>
+              <p>${isSaved
+                ? "Klik ikon simpan pada kiriman untuk menyimpannya di koleksi Anda."
+                : "Saat seseorang menandai nadia.pratama di foto, foto tersebut akan muncul di sini."}</p>
+            </div>
+          `;
+          return;
+        }
+
+        grid.innerHTML = visiblePosts.map((post, idx) => {
+          const showBadge = activeTab !== "reels" && (post.type === "carousel" || post.type === "reel");
+          const badgeSvg = post.type === "carousel"
+            ? `<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                 <path d="M19 3H9a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2z"></path>
+                 <path d="M5 9H4a1 1 0 0 0-1 1v10a2 2 0 0 0 2 2h10a1 1 0 0 0 1-1v-1H7a2 2 0 0 1-2-2V9z" opacity="0.9"></path>
+               </svg>`
+            : `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                 <rect x="3" y="3" width="18" height="18" rx="4"></rect>
+                 <line x1="3" y1="8.5" x2="21" y2="8.5"></line>
+                 <polygon points="10 12 16 15 10 18 10 12" fill="currentColor" stroke="none"></polygon>
+               </svg>`;
+
+          return `
+            <button class="grid-tile" type="button" data-idx="${idx}" aria-label="Buka kiriman: ${escapeHtml(post.alt)}">
+              <img src="${post.image}" alt="${escapeHtml(post.alt)}" loading="lazy" />
+              ${showBadge ? `<span class="tile-badge">${badgeSvg}</span>` : ""}
+              ${activeTab === "reels" ? `
+                <span class="reel-gradient"></span>
+                <span class="reel-views">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round">
+                    <polygon points="6 4 20 12 6 20 6 4"></polygon>
+                  </svg>
+                  ${post.views}
+                </span>
+              ` : ""}
+              <span class="tile-overlay">
+                <span class="overlay-stat">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="#ffffff">
+                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                  </svg>
+                  ${formatFullID(post.likes)}
+                </span>
+                <span class="overlay-stat">
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="#ffffff">
+                    <path d="M20.656 17.008a9.993 9.993 0 1 0-3.59 3.615L22 22Z"></path>
+                  </svg>
+                  ${post.comments.length}
+                </span>
+              </span>
+            </button>
+          `;
+        }).join("");
+
+        grid.querySelectorAll(".grid-tile").forEach(tile => {
+          tile.addEventListener("click", () => {
+            openPostModal(Number(tile.dataset.idx));
+          });
+        });
+      }
+
+      // ============================================================
+      // Tabs Switching
+      // ============================================================
+      function setActiveTab(tab) {
+        activeTab = tab;
+        document.querySelectorAll(".tab-btn").forEach(btn => {
+          const isMatch = btn.dataset.tab === tab;
+          btn.classList.toggle("active", isMatch);
+          btn.setAttribute("aria-selected", String(isMatch));
+        });
+        renderGrid();
+      }
+
+      document.querySelectorAll(".tab-btn").forEach(btn => {
+        btn.addEventListener("click", () => setActiveTab(btn.dataset.tab));
+      });
+
+      document.getElementById("sidebarReelsBtn").addEventListener("click", () => {
+        setActiveTab("reels");
+        document.getElementById("tabReels").scrollIntoView({ behavior: "smooth", block: "center" });
+      });
+
+      document.getElementById("mobileReelsBtn").addEventListener("click", () => {
+        setActiveTab("reels");
+        document.getElementById("tabReels").scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+
+      document.getElementById("sidebarProfileBtn").addEventListener("click", () => {
+        setActiveTab("posts");
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+
+      document.getElementById("mobileProfileBtn").addEventListener("click", () => {
+        setActiveTab("posts");
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+
+      // ============================================================
+      // Follow Toggle
+      // ============================================================
+      function updateFollowUI() {
+        document.querySelectorAll(".js-follow-btn").forEach(btn => {
+          btn.textContent = isFollowing ? "Mengikuti" : "Ikuti";
+          btn.classList.toggle("btn-ig-primary", !isFollowing);
+          btn.classList.toggle("btn-ig-secondary", isFollowing);
+        });
+        const count = isFollowing ? baseFollowers + 1 : baseFollowers;
+        document.querySelectorAll(".js-followers-compact").forEach(el => {
+          el.textContent = formatCompactID(count);
+        });
+      }
+
+      document.querySelectorAll(".js-follow-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          isFollowing = !isFollowing;
+          updateFollowUI();
+          showToast(isFollowing ? "Anda mulai mengikuti nadia.pratama" : "Berhenti mengikuti nadia.pratama");
+        });
+      });
+
+      document.querySelectorAll(".js-message-btn").forEach(btn => {
+        btn.addEventListener("click", () => showToast("Membuka obrolan dengan @nadia.pratama"));
+      });
+
+      document.querySelectorAll(".js-suggest-btn").forEach(btn => {
+        btn.addEventListener("click", () => openUserListModal("Akun disarankan", FOLLOWERS_LIST.slice(0, 4)));
+      });
+
+      document.getElementById("bioLinkBtn").addEventListener("click", e => {
+        e.preventDefault();
+        showToast("Tautan: linktr.ee/nadiapratama");
+      });
+
+      // ============================================================
+      // Theme Toggle (Light / Dark)
+      // ============================================================
+      function toggleTheme() {
+        const html = document.documentElement;
+        const isDark = html.getAttribute("data-theme") === "dark";
+        const next = isDark ? "light" : "dark";
+        html.setAttribute("data-theme", next);
+
+        const label = document.getElementById("themeToggleLabel");
+        const iconWrap = document.getElementById("themeIconWrap");
+        if (next === "dark") {
+          label.textContent = "Mode Terang";
+          iconWrap.innerHTML = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <circle cx="12" cy="12" r="4.5"></circle>
+            <line x1="12" y1="2" x2="12" y2="4.5"></line>
+            <line x1="12" y1="19.5" x2="12" y2="22"></line>
+            <line x1="4.93" y1="4.93" x2="6.7" y2="6.7"></line>
+            <line x1="17.3" y1="17.3" x2="19.07" y2="19.07"></line>
+            <line x1="2" y1="12" x2="4.5" y2="12"></line>
+            <line x1="19.5" y1="12" x2="22" y2="12"></line>
+            <line x1="4.93" y1="19.07" x2="6.7" y2="17.3"></line>
+            <line x1="17.3" y1="6.7" x2="19.07" y2="4.93"></line>
+          </svg>`;
+          showToast("Mode gelap diaktifkan");
+        } else {
+          label.textContent = "Mode Gelap";
+          iconWrap.innerHTML = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>`;
+          showToast("Mode terang diaktifkan");
+        }
+      }
+
+      document.getElementById("themeToggleBtn").addEventListener("click", toggleTheme);
+      document.getElementById("mobileThemeBtn").addEventListener("click", toggleTheme);
+
+      // ============================================================
+      // Post Detail Modal
+      // ============================================================
+      const postModal = document.getElementById("postModal");
+      const modalImg = document.getElementById("modalPostImg");
+      const modalLocation = document.getElementById("modalPostLocation");
+      const modalCommentsList = document.getElementById("modalCommentsList");
+      const modalLikeBtn = document.getElementById("modalLikeBtn");
+      const modalSaveBtn = document.getElementById("modalSaveBtn");
+      const modalLikesCount = document.getElementById("modalLikesCount");
+      const modalPostTime = document.getElementById("modalPostTime");
+      const modalCommentInput = document.getElementById("modalCommentInput");
+      const modalCommentSubmit = document.getElementById("modalCommentSubmit");
+      const modalHeartBurst = document.getElementById("modalHeartBurst");
+
+      function renderPostModal() {
+        const post = visiblePosts[currentModalIndex];
+        if (!post) return;
+
+        modalImg.src = post.image;
+        modalImg.alt = post.alt;
+        modalLocation.textContent = post.location;
+        modalPostTime.textContent = post.time;
+        modalLikesCount.textContent = `${formatFullID(post.likes)} suka`;
+
+        // Like icon state
+        modalLikeBtn.classList.toggle("liked", post.liked);
+        modalLikeBtn.innerHTML = post.liked
+          ? `<svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>`
+          : `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>`;
+
+        // Save icon state
+        modalSaveBtn.innerHTML = post.saved
+          ? `<svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><polygon points="20 21 12 14.44 4 21 4 3 20 3 20 21"></polygon></svg>`
+          : `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><polygon points="20 21 12 14.44 4 21 4 3 20 3 20 21"></polygon></svg>`;
+
+        // Caption + comments
+        const captionHtml = `
+          <div class="comment-row">
+            <img src="${AVATAR_SRC}" alt="nadia.pratama" class="post-mini-avatar" />
+            <div class="comment-body">
+              <span class="comment-user">nadia.pratama</span>${linkifyHashtags(post.caption)}
+              <div class="comment-meta"><span>${post.time}</span></div>
+            </div>
+          </div>
+        `;
+
+        const commentsHtml = post.comments.map(c => `
+          <div class="comment-row">
+            <span class="comment-avatar-initials" style="background:${c.color};">${c.user.slice(0, 2).toUpperCase()}</span>
+            <div class="comment-body">
+              <span class="comment-user">${escapeHtml(c.user)}</span>${escapeHtml(c.text)}
+              <div class="comment-meta"><span>${c.time}</span><button type="button" style="font-weight:600;color:var(--ig-text-secondary);">Balas</button></div>
+            </div>
+          </div>
+        `).join("");
+
+        modalCommentsList.innerHTML = captionHtml + commentsHtml;
+
+        // Nav arrows visibility
+        document.getElementById("postPrevBtn").style.visibility = currentModalIndex > 0 ? "visible" : "hidden";
+        document.getElementById("postNextBtn").style.visibility = currentModalIndex < visiblePosts.length - 1 ? "visible" : "hidden";
+      }
+
+      function openPostModal(idx) {
+        currentModalIndex = idx;
+        renderPostModal();
+        postModal.classList.add("open");
+        document.body.style.overflow = "hidden";
+      }
+
+      function closePostModal() {
+        postModal.classList.remove("open");
+        document.body.style.overflow = "";
+        renderGrid();
+      }
+
+      function togglePostLike(forceLike = false) {
+        const post = visiblePosts[currentModalIndex];
+        if (!post) return;
+        if (forceLike && post.liked) {
+          triggerHeartBurst();
+          return;
+        }
+        post.liked = !post.liked;
+        post.likes += post.liked ? 1 : -1;
+        if (post.liked && forceLike) triggerHeartBurst();
+        renderPostModal();
+      }
+
+      function triggerHeartBurst() {
+        modalHeartBurst.classList.remove("animate");
+        void modalHeartBurst.offsetWidth;
+        modalHeartBurst.classList.add("animate");
+      }
+
+      document.getElementById("postModalClose").addEventListener("click", closePostModal);
+      postModal.addEventListener("click", e => {
+        if (e.target === postModal) closePostModal();
+      });
+
+      document.getElementById("postPrevBtn").addEventListener("click", () => {
+        if (currentModalIndex > 0) {
+          currentModalIndex -= 1;
+          renderPostModal();
+        }
+      });
+
+      document.getElementById("postNextBtn").addEventListener("click", () => {
+        if (currentModalIndex < visiblePosts.length - 1) {
+          currentModalIndex += 1;
+          renderPostModal();
+        }
+      });
+
+      modalLikeBtn.addEventListener("click", () => togglePostLike(false));
+      document.getElementById("postMediaPane").addEventListener("dblclick", () => {
+        triggerHeartBurst();
+        const post = visiblePosts[currentModalIndex];
+        if (post && !post.liked) {
+          post.liked = true;
+          post.likes += 1;
+          renderPostModal();
+        }
+      });
+
+      modalSaveBtn.addEventListener("click", () => {
+        const post = visiblePosts[currentModalIndex];
+        if (!post) return;
+        post.saved = !post.saved;
+        renderPostModal();
+        showToast(post.saved ? "Kiriman disimpan ke koleksi" : "Dihapus dari tersimpan");
+      });
+
+      document.getElementById("modalShareBtn").addEventListener("click", () => {
+        showToast("Tautan kiriman berhasil disalin");
+      });
+
+      document.getElementById("modalCommentFocusBtn").addEventListener("click", () => {
+        modalCommentInput.focus();
+      });
+
+      document.getElementById("modalOptionsBtn").addEventListener("click", () => {
+        openOptionsSheet("Opsi Kiriman");
+      });
+
+      modalCommentInput.addEventListener("input", () => {
+        modalCommentSubmit.classList.toggle("ready", modalCommentInput.value.trim().length > 0);
+      });
+
+      document.getElementById("modalCommentForm").addEventListener("submit", e => {
+        e.preventDefault();
+        const text = modalCommentInput.value.trim();
+        if (!text) return;
+        const post = visiblePosts[currentModalIndex];
+        post.comments.push({ user: "anda", color: "#0095f6", text, time: "Baru saja" });
+        modalCommentInput.value = "";
+        modalCommentSubmit.classList.remove("ready");
+        renderPostModal();
+        modalCommentsList.scrollTop = modalCommentsList.scrollHeight;
+      });
+
+      // ============================================================
+      // Story Viewer Modal
+      // ============================================================
+      const storyModal = document.getElementById("storyModal");
+      const storyImage = document.getElementById("storyImage");
+      const storyBars = document.getElementById("storyProgressBars");
+      const storyTitleText = document.getElementById("storyTitleText");
+      const storyTimeText = document.getElementById("storyTimeText");
+      const storyCaptionText = document.getElementById("storyCaptionText");
+
+      function renderStorySlide() {
+        const slide = activeSlides[currentSlideIdx];
+        if (!slide) {
+          closeStory();
+          return;
+        }
+        storyImage.src = slide.image;
+        storyTitleText.textContent = storyTitle;
+        storyTimeText.textContent = slide.time;
+        storyCaptionText.textContent = slide.caption;
+
+        storyBars.innerHTML = activeSlides.map((_, idx) => `
+          <div class="story-bar-track">
+            <div class="story-bar-fill" style="width:${idx < currentSlideIdx ? 100 : 0}%;" data-bar="${idx}"></div>
+          </div>
+        `).join("");
+
+        storyProgress = 0;
+        clearInterval(storyTimer);
+        storyTimer = setInterval(() => {
+          if (storyPaused) return;
+          storyProgress += 2;
+          const activeBar = storyBars.querySelector(`[data-bar="${currentSlideIdx}"]`);
+          if (activeBar) activeBar.style.width = `${Math.min(storyProgress, 100)}%`;
+          if (storyProgress >= 100) {
+            if (currentSlideIdx < activeSlides.length - 1) {
+              currentSlideIdx += 1;
+              renderStorySlide();
+            } else {
+              closeStory();
+            }
+          }
+        }, 100);
+      }
+
+      function openStory(slides, title = "nadia.pratama") {
+        activeSlides = slides;
+        currentSlideIdx = 0;
+        storyPaused = false;
+        storyTitle = title;
+        storyModal.classList.add("open");
+        document.body.style.overflow = "hidden";
+        renderStorySlide();
+      }
+
+      function closeStory() {
+        clearInterval(storyTimer);
+        storyModal.classList.remove("open");
+        document.body.style.overflow = "";
+      }
+
+      document.getElementById("profileStoryBtn").addEventListener("click", () => {
+        document.getElementById("profileStoryBtn").classList.add("viewed");
+        openStory(PROFILE_STORY, "nadia.pratama");
+      });
+
+      document.getElementById("storyModalClose").addEventListener("click", closeStory);
+      document.getElementById("storyTapPrev").addEventListener("click", () => {
+        if (currentSlideIdx > 0) {
+          currentSlideIdx -= 1;
+          renderStorySlide();
+        }
+      });
+      document.getElementById("storyTapNext").addEventListener("click", () => {
+        if (currentSlideIdx < activeSlides.length - 1) {
+          currentSlideIdx += 1;
+          renderStorySlide();
+        } else {
+          closeStory();
+        }
+      });
+
+      document.getElementById("storyPauseBtn").addEventListener("click", e => {
+        storyPaused = !storyPaused;
+        e.currentTarget.innerHTML = storyPaused
+          ? `<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>`
+          : `<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16"></rect><rect x="14" y="4" width="4" height="16"></rect></svg>`;
+      });
+
+      document.getElementById("storyReplyForm").addEventListener("submit", e => {
+        e.preventDefault();
+        const input = document.getElementById("storyReplyInput");
+        if (!input.value.trim()) return;
+        input.value = "";
+        showToast("Balasan cerita terkirim");
+      });
+
+      // ============================================================
+      // Simple Modal: Followers / Following / Options Sheet
+      // ============================================================
+      const simpleModal = document.getElementById("simpleModal");
+      const simpleContent = document.getElementById("simpleDialogContent");
+
+      function closeSimpleModal() {
+        simpleModal.classList.remove("open");
+        if (!postModal.classList.contains("open") && !storyModal.classList.contains("open")) {
+          document.body.style.overflow = "";
+        }
+      }
+
+      simpleModal.addEventListener("click", e => {
+        if (e.target === simpleModal) closeSimpleModal();
+      });
+
+      function openUserListModal(title, list) {
+        simpleContent.innerHTML = `
+          <div class="simple-dialog-header">
+            <span>${title}</span>
+            <button class="simple-dialog-close" type="button" id="simpleCloseBtn" aria-label="Tutup">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+              </svg>
+            </button>
+          </div>
+          <div class="user-list">
+            ${list.map((u, idx) => `
+              <div class="user-list-item">
+                <div class="user-list-left">
+                  <span class="comment-avatar-initials" style="width:44px;height:44px;font-size:14px;background:${u.color};">${u.handle.slice(0, 2).toUpperCase()}</span>
+                  <div class="user-list-text">
+                    <span class="user-list-handle">
+                      ${u.handle}
+                      ${u.verified ? `<svg class="verified-badge" style="width:13px;height:13px;" viewBox="0 0 24 24"><path fill="#0095F6" d="M12 2l2.4 1.9 3-.3 1.2 2.8 2.8 1.2-.3 3L23 13l-1.9 2.4.3 3-2.8 1.2-1.2 2.8-3-.3L12 24l-2.4-1.9-3 .3-1.2-2.8-2.8-1.2.3-3L1 13l1.9-2.4-.3-3 2.8-1.2 1.2-2.8 3 .3L12 2z" transform="translate(0 -1) scale(1 0.96)"/><path fill="#fff" d="M10.4 15.8L6.8 12.2l1.4-1.4 2.2 2.2 5.4-5.4 1.4 1.4-6.8 6.8z"/></svg>` : ""}
+                    </span>
+                    <span class="user-list-name">${u.name}</span>
+                  </div>
+                </div>
+                <button class="btn-ig ${u.following ? "btn-ig-secondary" : "btn-ig-primary"}" type="button" data-user-idx="${idx}">
+                  ${u.following ? "Mengikuti" : "Ikuti"}
+                </button>
+              </div>
+            `).join("")}
+          </div>
+        `;
+        document.getElementById("simpleCloseBtn").addEventListener("click", closeSimpleModal);
+        simpleContent.querySelectorAll("[data-user-idx]").forEach(btn => {
+          btn.addEventListener("click", () => {
+            const u = list[Number(btn.dataset.userIdx)];
+            u.following = !u.following;
+            btn.textContent = u.following ? "Mengikuti" : "Ikuti";
+            btn.classList.toggle("btn-ig-primary", !u.following);
+            btn.classList.toggle("btn-ig-secondary", u.following);
+          });
+        });
+        simpleModal.classList.add("open");
+        document.body.style.overflow = "hidden";
+      }
+
+      function openOptionsSheet() {
+        const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+        simpleContent.innerHTML = `
+          <button class="sheet-item danger" type="button" data-opt="Blokir">Blokir</button>
+          <button class="sheet-item danger" type="button" data-opt="Batasi">Batasi</button>
+          <button class="sheet-item danger" type="button" data-opt="Laporkan">Laporkan</button>
+          <button class="sheet-item" type="button" data-opt="Bagikan profil">Bagikan profil ini</button>
+          <button class="sheet-item" type="button" data-opt="Salin tautan">Salin tautan profil</button>
+          <button class="sheet-item" type="button" id="sheetThemeOpt">Beralih ke ${isDark ? "Mode Terang" : "Mode Gelap"}</button>
+          <button class="sheet-item" type="button" id="sheetCancelOpt">Batal</button>
+        `;
+        simpleContent.querySelectorAll("[data-opt]").forEach(btn => {
+          btn.addEventListener("click", () => {
+            closeSimpleModal();
+            showToast(btn.dataset.opt === "Salin tautan" ? "Tautan profil @nadia.pratama disalin" : `Aksi: ${btn.dataset.opt}`);
+          });
+        });
+        document.getElementById("sheetThemeOpt").addEventListener("click", () => {
+          closeSimpleModal();
+          toggleTheme();
+        });
+        document.getElementById("sheetCancelOpt").addEventListener("click", closeSimpleModal);
+        simpleModal.classList.add("open");
+        document.body.style.overflow = "hidden";
+      }
+
+      // Bind Stats & More buttons
+      document.getElementById("desktopFollowersStat").addEventListener("click", () => openUserListModal("Pengikut", FOLLOWERS_LIST));
+      document.getElementById("mobileFollowersStat").addEventListener("click", () => openUserListModal("Pengikut", FOLLOWERS_LIST));
+      document.getElementById("desktopFollowingStat").addEventListener("click", () => openUserListModal("Mengikuti", FOLLOWING_LIST));
+      document.getElementById("mobileFollowingStat").addEventListener("click", () => openUserListModal("Mengikuti", FOLLOWING_LIST));
+      document.getElementById("desktopPostsStat").addEventListener("click", () => setActiveTab("posts"));
+      document.getElementById("mobilePostsStat").addEventListener("click", () => setActiveTab("posts"));
+      document.getElementById("desktopMoreBtn").addEventListener("click", openOptionsSheet);
+      document.getElementById("mobileMoreBtn").addEventListener("click", openOptionsSheet);
+      document.getElementById("sidebarMoreBtn").addEventListener("click", openOptionsSheet);
+
+      // Generic nav feedback
+      document.querySelectorAll("[data-nav]").forEach(el => {
+        el.addEventListener("click", e => {
+          if (el.tagName === "A") e.preventDefault();
+          showToast(`Navigasi: ${el.dataset.nav}`);
+        });
+      });
+
+      // Keyboard navigation
+      document.addEventListener("keydown", e => {
+        if (e.key === "Escape") {
+          if (simpleModal.classList.contains("open")) closeSimpleModal();
+          else if (storyModal.classList.contains("open")) closeStory();
+          else if (postModal.classList.contains("open")) closePostModal();
+        } else if (postModal.classList.contains("open") && document.activeElement !== modalCommentInput) {
+          if (e.key === "ArrowLeft" && currentModalIndex > 0) {
+            currentModalIndex -= 1;
+            renderPostModal();
+          } else if (e.key === "ArrowRight" && currentModalIndex < visiblePosts.length - 1) {
+            currentModalIndex += 1;
+            renderPostModal();
+          }
+        }
+      });
+
+      // Init
+      renderHighlights();
+      renderGrid();
+      updateFollowUI();
+    })();
+  </script>
+</body>
+</html>
